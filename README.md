@@ -57,7 +57,7 @@ Reto5_Plan_Estrategia_MKTDIGITAL_OHHSTYLE/
     ├── 3postinstagram.png
     └── ohh_style_banner_1920x600.png
 
-
+```
 📑 3. Documentos y su Funcionalidad
 A continuación se detalla cada uno de los entregables, su propósito y el acceso directo a los mismos.
 
@@ -119,15 +119,7 @@ Crecimiento de Comunidad: Aumento de seguidores en las cuentas de Ohh-Style y de
 
 Participación: Número de usuarios que suben su look con el hashtag #BrillaConOhhStyle.
 
-🔗 6. Acceso Rápido (Enlaces Directos)
-Documento	Enlace Directo	Formato
-Análisis de Mercado	Abrir PDF	PDF
-Briefing	Abrir PDF	PDF
-Guion del Reel	Abrir Word	DOCX
-Storyboard (1-8)	Ver carpeta	PNG
-Post Lanzamiento	Abrir PNG	PNG
-Banner Web	Abrir PNG	PNG
-Presentación Completa	Ver en Canva	Enlace
+
 📬 7. Contacto
 Autor: Judit Giravent Pineda
 
